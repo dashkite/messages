@@ -32,14 +32,14 @@
     "@dashkite/genie": "^0.20.26",
     "@dashkite/genie-clean": "^0.9.0",
     "@dashkite/genie-coffee": "^0.9.0",
-    "@dashkite/genie-module": "^0.5.55",
+    "@dashkite/genie-module": "link:../genie-module",
     "@dashkite/genie-release": "^0.5.16",
     "@dashkite/genie-yaml": "^0.7.0"
   },
   "dependencies": {
     "@dashkite/format-text": "^0.5.0",
     "@dashkite/generic": "^0.5.0",
-    "@dashkite/joy": "^0.7.0"
+    "@dashkite/joy": "link:../joy"
   },
   "files": [
     "build/browser/src",

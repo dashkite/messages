@@ -6,7 +6,7 @@ import greetings from "./greetings"
 
 import { Messages } from "../src"
 
-messages = Messages.create()
+messages = Messages.make {}
 
 messages.add greetings
 
