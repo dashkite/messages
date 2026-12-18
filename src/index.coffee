@@ -11,11 +11,11 @@ Code =
     ( Generic.make "toString" )
       .define [ String ], ( code ) -> code
       .define [ Array ], ( code ) -> code.join " :: "
-  
+
 class Messages
 
-  @make: ( options ) -> 
-    Object.assign ( new @ ), 
+  @make: ( options ) ->
+    Object.assign ( new @ ),
       unresolved: ( options.unresolved ? Fn.identity )
 
   constructor: ->
@@ -25,7 +25,7 @@ class Messages
     Meta.properties
       prefix:
         get: -> @_prefix ? ""
-        set: (prefix) -> @_prefix = "#{ prefix }: "
+        set: ( prefix ) -> @_prefix = "#{ prefix }: "
   ]
 
   add: ( codes ) ->
@@ -44,7 +44,7 @@ class Messages
     else
       @unresolved Code.toString code
 
-  failure: ( code, context = {} ) ->
+  failure: ( code, context = {}) ->
     error = new Error "#{ @message code, context }"
     Object.assign error, { code, context }
 

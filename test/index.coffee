@@ -13,7 +13,7 @@ messages.add greetings
 do ->
 
   print await test "@dashkite/messages",  [
-    
+
     test "hello", ->
       assert.equal "Hello, world!",
         messages.expand "hello", name: "world"
